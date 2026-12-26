@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Centipede
+id=centipede
+name=Centipede (MiSTer KV260)
+category=Arcade
+description=Upstream MiSTer-devel Centipede core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-centipede/mister_centipede_kv260.bit.bin
+dtbo=/lib/firmware/mister-centipede/mister_centipede_kv260.dtbo
+overlay=mister-centipede
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core centipede
+hps_daemon=1
+hps_base=0x80000000
+config_section=centipede
+nvram_dir=/media/fat/config/nvram/centipede
+enabled=1

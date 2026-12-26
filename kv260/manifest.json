@@ -1,0 +1,23 @@
+{
+  "core_id": "centipede",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-Centipede_KriSTer",
+  "name": "Centipede",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-Centipede_MiSTer.git",
+  "upstream_commit": "709666e7e94b0e312b9fa05bdf5ec0d037c4d1d2",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_centipede_kv260.tcl",
+  "rtl_file_count": 8,
+  "pll": {
+    "vco_mhz": 1403.125,
+    "err_pct": 0.0024,
+    "mult_f": 56.125,
+    "divclk_divide": 2,
+    "clk0_divide_f": 29.0,
+    "clk1_divide": 58,
+    "clk2_divide": 116
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "256x240 @ 60.00 Hz, AXI_ERR=0"
+}
